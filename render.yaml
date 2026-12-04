@@ -1,0 +1,9 @@
+# Render.com の Blueprint（New + > Blueprint から GitHub リポジトリを選ぶだけ）
+services:
+  - type: web
+    name: survev-proxy
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz

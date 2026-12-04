@@ -1,0 +1,15 @@
+{
+  "name": "survev-proxy",
+  "version": "1.0.0",
+  "description": "Reverse proxy (HTTP + WebSocket) for playing survev.io through your own domain",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "DEBUG=1 node server.js",
+    "test": "node test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" },
+  "license": "MIT"
+}
